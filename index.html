@@ -81,6 +81,12 @@ p { margin: 0; }
 .top-nav { display: flex; align-items: center; gap: 18px; }
 .top-link { font-size: var(--s-sm); color: var(--muted); text-decoration: none; }
 .top-link:hover { color: var(--fg); }
+.lang-hint { background: var(--bg-2); border-bottom: 1px solid var(--line); font-size: var(--s-sm); }
+.lang-hint-in { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 8px; }
+.lang-hint a { color: var(--fg); text-decoration: none; }
+.lang-hint a:hover { color: var(--dusk); }
+.lang-hint-x { background: none; border: 0; color: var(--muted); font: inherit; font-size: 22px; line-height: 1; padding: 4px 8px; cursor: pointer; }
+.lang-hint-x:hover { color: var(--fg); }
 
 /* Hero */
 .hero { position: relative; }
@@ -353,6 +359,27 @@ footer { border-top: 1px solid var(--line); padding-block: 32px 48px; font-size:
 <script defer src="https://userver.taile574c0.ts.net/script.js" data-website-id="868651f9-d772-4eb3-b1ca-0b34dcb4deab" data-domains="detox-launcher.com"></script>
 </head>
 <body>
+<div class="lang-hint" id="langHint" lang="en" hidden>
+  <div class="wrap lang-hint-in">
+    <a href="en/" hreflang="en" data-umami-event="lang-hint-en">This page is also available in English →</a>
+    <button type="button" class="lang-hint-x" aria-label="Dismiss">×</button>
+  </div>
+</div>
+<script>
+/* Hinweis auf die englische Seite – nur für Browser, deren erste Sprache nicht Deutsch ist; keine Weiterleitung (Google) */
+(function () {
+  try {
+    var h = document.getElementById('langHint');
+    var l = (navigator.languages && navigator.languages[0]) || navigator.language || '';
+    if (/^de\b/i.test(l) || localStorage.getItem('langHintClosed')) return;
+    h.hidden = false;
+    h.querySelector('button').addEventListener('click', function () {
+      h.hidden = true;
+      try { localStorage.setItem('langHintClosed', '1'); } catch (e) {}
+    });
+  } catch (e) {}
+})();
+</script>
 <div class="wrap">
   <header class="top">
     <a class="mark" href="#top" id="top"><b>Detox</b> Launcher</a>
