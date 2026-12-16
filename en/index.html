@@ -328,6 +328,13 @@ section { padding-block: clamp(64px, 10vw, 128px); }
 .final h2 b { font-weight: 800; }
 .final p { margin: 22px auto 0; max-width: 40ch; color: var(--muted); font-size: var(--s-lg); font-weight: 300; }
 .final .cta-row { justify-content: center; }
+.sibling { padding-top: 0; border-top: 0 !important; }
+.sibling a { display: flex; align-items: center; justify-content: space-between; gap: 24px; max-width: 900px; margin: 0 auto; padding: 26px 28px; border: 1px solid var(--line); border-radius: 18px; color: var(--fg); text-decoration: none; transition: border-color .2s, background-color .2s; }
+.sibling a:hover { border-color: var(--muted); background: var(--bg-2); }
+.sibling small { display: block; color: var(--muted); font-size: var(--s-sm); margin-bottom: 4px; }
+.sibling strong { font-size: var(--s-md); font-weight: 600; }
+.sibling span.go { flex: none; font-size: var(--s-md); white-space: nowrap; }
+@media (max-width: 600px) { .sibling a { flex-direction: column; align-items: flex-start; } }
 
 footer { border-top: 1px solid var(--line); padding-block: 32px 48px; font-size: var(--s-xs); color: var(--muted); }
 .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px 32px; }
@@ -587,6 +594,15 @@ footer { border-top: 1px solid var(--line); padding-block: 32px 48px; font-size:
         Free on Google Play
       </a>
     </div>
+  </div>
+</section>
+
+<section class="rule sibling" aria-label="Sister app">
+  <div class="wrap">
+    <a href="https://kgruhler.github.io/takt-launcher/en/">
+      <div><small>Is it mostly the endless notifications?</small><strong>Takt Launcher collects them and delivers them at your times – your people still get through right away.</strong></div>
+      <span class="go">Visit Takt Launcher →</span>
+    </a>
   </div>
 </section>
 
