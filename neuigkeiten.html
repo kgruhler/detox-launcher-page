@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Neuigkeiten · Detox Launcher</title>
+<meta name="description" content="Was sich in den letzten Updates von Detox Launcher geändert hat.">
+<link rel="canonical" href="https://detox-launcher.com/neuigkeiten.html">
+<link rel="alternate" hreflang="de" href="https://detox-launcher.com/neuigkeiten.html">
+<link rel="alternate" hreflang="en" href="https://detox-launcher.com/en/whats-new.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0b0f1e">
+<style>
+@font-face { font-family: "Roboto Flex"; font-weight: 100 900; font-display: swap; src: url(fonts/roboto-flex-latin.woff2) format("woff2"); }
+:root { --bg: #0b0f1e; --bg-2: #121830; --fg: #eef0f7; --muted: #98a0b8; --line: #242b46; --accent: #e3a576; --glow: rgba(227,165,118,.16); color-scheme: dark; }
+@media (prefers-color-scheme: light) { :root { --bg: #eef0f5; --bg-2: #e2e5ee; --fg: #131729; --muted: #575e75; --line: #cfd3e0; --accent: #b4612f; --glow: rgba(180,97,47,.12); color-scheme: light; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: "Roboto Flex", Roboto, system-ui, sans-serif; font-weight: 350; line-height: 1.6; font-size: 17px; -webkit-font-smoothing: antialiased; }
+main { max-width: 720px; margin: 0 auto; padding: 32px max(16px, env(safe-area-inset-left, 0px)) 80px; }
+a { color: inherit; }
+.top { display: flex; justify-content: space-between; gap: 16px; font-size: 15px; }
+.top a { color: var(--muted); text-decoration: none; }
+.top a:hover { color: var(--fg); }
+h1 { font-weight: 200; font-size: clamp(40px, 8vw, 64px); letter-spacing: -.02em; line-height: 1.05; margin: 40px 0 16px; }
+.lede { color: var(--muted); font-size: 19px; font-weight: 300; margin: 0 0 24px; max-width: 36ch; }
+.current { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-bottom: 56px; font-size: 15px; color: var(--muted); }
+.current b { color: var(--fg); font-weight: 600; }
+.current a { color: var(--fg); text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; }
+.current a:hover { border-color: var(--accent); }
+.timeline { list-style: none; margin: 0; padding: 0; position: relative; }
+.timeline::before { content: ""; position: absolute; left: 7px; top: 10px; bottom: 10px; width: 2px; background: var(--line); border-radius: 2px; }
+.entry { position: relative; padding: 0 0 48px 40px; }
+.entry:last-child { padding-bottom: 0; }
+.entry::before { content: ""; position: absolute; left: 0; top: 6px; width: 16px; height: 16px; border-radius: 50%; background: var(--bg); border: 2px solid var(--muted); }
+.entry.big::before, .entry.latest::before { background: var(--accent); border-color: var(--accent); box-shadow: 0 0 0 6px var(--glow); }
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; font-size: 14px; color: var(--muted); }
+.meta time { color: var(--fg); font-weight: 500; }
+.badge { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); border: 1px solid var(--accent); border-radius: 999px; padding: 1px 10px; }
+h2 { font-weight: 600; font-size: 22px; letter-spacing: -.01em; line-height: 1.25; margin: 8px 0 10px; }
+.entry.big h2 { font-size: 26px; }
+ul { margin: 0; padding-left: 20px; }
+.entry li { color: var(--muted); margin: 6px 0; }
+.entry li::marker { color: var(--accent); }
+.note { margin-top: 64px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 15px; color: var(--muted); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+</style>
+<script defer src="https://userver.taile574c0.ts.net/script.js" data-website-id="868651f9-d772-4eb3-b1ca-0b34dcb4deab" data-domains="detox-launcher.com"></script>
+</head>
+<body>
+<main>
+<div class="top"><a href="./">← Detox Launcher</a><a href="en/whats-new.html" hreflang="en" lang="en">English</a></div>
+<h1>Neuigkeiten</h1>
+<p class="lede">Was sich in den letzten Updates geändert hat. Die neueste Version steht oben.</p>
+<div class="current"><span>Aktuelle Version: <b>0.10.5</b></span><a data-umami-event="play-store-news" href="https://play.google.com/store/apps/details?id=com.kevinnovation.detoxlauncher" target="_blank" rel="noopener">Bei Google Play laden ↗</a></div>
+<ol class="timeline">
+  <li class="entry latest">
+    <div class="meta"><time>17. Dezember 2026</time><span class="ver">Versionen 0.10.4 – 0.10.5</span></div>
+    <h2>Neues Icon und eine flüssigere App-Liste</h2>
+    <ul><li>Neues App-Icon: ein ruhiger Abendhimmel mit untergehender Sonne. Passt jetzt auch zu Designsymbolen.</li><li>In der App-Liste bleibt der aktuelle Buchstabe oben stehen, und die Alphabet-Leiste zeigt, wo du gerade bist.</li><li>Wählst du eine App über die Leiste, folgt die Liste deinem Daumen.</li></ul>
+  </li>
+  <li class="entry">
+    <div class="meta"><time>7.–8. Dezember 2026</time><span class="ver">Versionen 0.10.2 – 0.10.3</span></div>
+    <h2>Das Datum wie gewohnt</h2>
+    <ul><li>Das Datum steht wieder direkt unter der Uhr, groß und gut lesbar wie früher.</li></ul>
+  </li>
+  <li class="entry big">
+    <div class="meta"><time>30. November 2026</time><span class="ver">Versionen 0.10.0 – 0.10.1</span><span class="badge">Großes Update</span></div>
+    <h2>Neues Design und Fokus auf Knopfdruck</h2>
+    <ul><li>Neues Design: ruhiger und klarer, mit Farben aus deinem Hintergrundbild.</li><li>Fokus auf Knopfdruck: Tippe auf den Mond, und alles außer deinen erlaubten Apps und Favoriten pausiert – von 15 Minuten bis 12 Stunden oder täglich zu festen Zeiten. Ein Ring zählt die Zeit herunter.</li><li>Bewusst öffnen: Vor ausgewählten Apps kommt erst ein Atemzug, geöffnet wird durch Halten.</li><li>Tageslimit pro App mit sanfter Hürde und ein Rückblick nach langer Nutzung.</li><li>Die Suche findet auch Kontakte und bietet die Websuche an.</li><li>Bis zu 9 Favoriten, Ausrichtung links, mittig oder rechts, Hintergrund abdunkeln per Regler.</li><li>Weniger Akkuverbrauch auf einfachen Geräten.</li></ul>
+  </li>
+  <li class="entry big">
+    <div class="meta"><time>6.–7. November 2026</time><span class="ver">Versionen 0.9.8 – 0.9.13</span><span class="badge">Großes Update</span></div>
+    <h2>Werbefrei, Bildschirmzeit und deine Menschen</h2>
+    <ul><li>Detox Launcher ist jetzt komplett werbefrei.</li><li>Deine Menschen: bis zu 5 wichtige Kontakte direkt auf der Startseite. Antippen öffnet den Chat in Signal, Telegram, Threema, WhatsApp oder per SMS.</li><li>Deine Bildschirmzeit von heute auf der Startseite, dazu eine Statistik mit Wochenübersicht und ein Wochenrückblick am Montag.</li><li>Optional: nächster Termin und Wetter unter dem Datum.</li><li>Die Suche versteht Tippfehler und Initialen und startet auf Wunsch die Websuche mit der Suchmaschine deiner Wahl.</li><li>Eine kurze Einrichtung beim ersten Start hilft dir, deine Favoriten zu wählen.</li></ul>
+  </li>
+  <li class="entry">
+    <div class="meta"><time>25. Oktober 2026</time><span class="ver">Version 0.9.7</span></div>
+    <h2>Eine flüssigere Alphabet-Leiste</h2>
+    <ul><li>Die Alphabet-Leiste reagiert flüssiger: Beim langsamen Scrollen werden keine Buchstaben mehr übersprungen.</li><li>Neu in den Einstellungen: App-Icons neben den Namen in der App-Liste.</li></ul>
+  </li>
+</ol>
+<p class="note">Updates kommen automatisch über Google Play. Fragen oder Wünsche? Schreib mir gern an <a href="mailto:kevin.p4ul@gmail.com">kevin.p4ul@gmail.com</a>.</p>
+</main>
+</body>
+</html>

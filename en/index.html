@@ -82,6 +82,7 @@ p { margin: 0; }
 .top-nav { display: flex; align-items: center; gap: 18px; }
 .top-link { font-size: var(--s-sm); color: var(--muted); text-decoration: none; }
 .top-link:hover { color: var(--fg); }
+@media (max-width: 430px) { .top-news { display: none; } }
 
 /* Hero */
 .hero { position: relative; }
@@ -364,7 +365,7 @@ footer { border-top: 1px solid var(--line); padding-block: 32px 48px; font-size:
 <div class="wrap">
   <header class="top">
     <a class="mark" href="#top" id="top"><b>Detox</b> Launcher</a>
-    <nav class="top-nav"><a class="top-link" href="../" hreflang="de" lang="de">Deutsch</a><a data-umami-event="play-store" class="top-link" href="https://play.google.com/store/apps/details?id=com.kevinnovation.detoxlauncher&amp;hl=en" target="_blank" rel="noopener">Google Play ↗</a></nav>
+    <nav class="top-nav"><a class="top-link top-news" href="whats-new.html">What's new</a><a class="top-link" href="../" hreflang="de" lang="de">Deutsch</a><a data-umami-event="play-store" class="top-link" href="https://play.google.com/store/apps/details?id=com.kevinnovation.detoxlauncher&amp;hl=en" target="_blank" rel="noopener">Google Play ↗</a></nav>
   </header>
 </div>
 
@@ -610,6 +611,7 @@ footer { border-top: 1px solid var(--line); padding-block: 32px 48px; font-size:
   <div class="wrap foot">
     <span>© 2026 <a href="https://kevinnovation.de" rel="author">Kevin Paul</a>, Laupheim · This site sets no cookies.</span>
     <nav>
+      <a href="whats-new.html">What's new</a>
       <a href="privacy.html">Privacy</a>
       <a href="../impressum.html" hreflang="de">Legal notice</a>
       <a href="mailto:kevin.p4ul@gmail.com">Contact</a>

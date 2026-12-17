@@ -12,6 +12,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://detox-launcher.com/en/"/>
     <lastmod>2026-11-29</lastmod>
   </url>
+  <url>
+    <loc>https://detox-launcher.com/neuigkeiten.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://detox-launcher.com/neuigkeiten.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://detox-launcher.com/en/whats-new.html"/>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://detox-launcher.com/en/whats-new.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://detox-launcher.com/neuigkeiten.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://detox-launcher.com/en/whats-new.html"/>
+    <lastmod>2026-12-17</lastmod>
+  </url>
   <url><loc>https://detox-launcher.com/datenschutz.html</loc></url>
   <url><loc>https://detox-launcher.com/en/privacy.html</loc></url>
 </urlset>
