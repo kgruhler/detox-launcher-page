@@ -5,11 +5,19 @@ OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path
 PLAY = "https://play.google.com/store/apps/details?id=com.kevinnovation.detoxlauncher"
 
 ENTRIES = [
-  dict(versions="0.10.6", big=False,
-    de=("18. Dezember 2026", "Treffsicher mit dem Daumen", [
-        "Wählst du in der App-Liste eine App mit dem Daumen, verrutscht die Auswahl beim Loslassen nicht mehr."]),
-    en=("December 18, 2026", "Spot-on with your thumb", [
-        "When you pick an app with your thumb in the app list, the selection no longer slips as you let go."])),
+  dict(versions="0.10.6 – 0.11.0", big=True,
+    de=("18. Dezember 2026", "Die Startseite direkt anpassen", [
+        "Halte die Uhr oder das Datum gedrückt. In der Vorschau siehst du sofort, wie Schriftart, Größe und Stärke wirken. Die Farben gelten für beide.",
+        "Halte eine freie Stelle gedrückt, um Favoriten, Schrift und Hintergrund zu ändern. Von hier kommst du auch zu allen Einstellungen.",
+        "Auch Wetter, Termin und Bildschirmzeit haben ihre Einstellungen direkt dort, wo du sie siehst. Halte die jeweilige Anzeige gedrückt.",
+        "In der App-Liste bleibt der gewählte Buchstabe beim Einwischen stabil. Am unteren Rand scrollt die Liste bis zur letzten App dieses Buchstabens. Ziehe den Daumen leicht hoch für eine Pause und wieder nach unten zum Weiterscrollen.",
+        "Beim Loslassen verrutscht die App-Auswahl nicht mehr."]),
+    en=("December 18, 2026", "Customize your home screen in place", [
+        "Touch and hold the clock or date to preview different fonts, sizes and weights. The colors apply to both.",
+        "Hold an empty spot to change your favorites, text style or background. You can also reach all settings from here.",
+        "Touch and hold the weather, your next event or your screen time to open its settings.",
+        "In the app drawer, the selected letter stays put as you slide inwards. Hold your thumb at the bottom edge to scroll to the last app under that letter. Move up slightly to pause and down again to resume.",
+        "The selected app no longer slips as you lift your thumb."])),
   dict(versions="0.10.4 – 0.10.5", big=False,
     de=("17. Dezember 2026", "Neues Icon und eine flüssigere App-Liste", [
         "Neues App-Icon: ein ruhiger Abendhimmel mit untergehender Sonne. Passt jetzt auch zu Designsymbolen.",
