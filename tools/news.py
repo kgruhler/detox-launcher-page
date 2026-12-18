@@ -5,6 +5,11 @@ OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path
 PLAY = "https://play.google.com/store/apps/details?id=com.kevinnovation.detoxlauncher"
 
 ENTRIES = [
+  dict(versions="0.10.6", big=False,
+    de=("18. Dezember 2026", "Treffsicher mit dem Daumen", [
+        "Wählst du in der App-Liste eine App mit dem Daumen, verrutscht die Auswahl beim Loslassen nicht mehr."]),
+    en=("December 18, 2026", "Spot-on with your thumb", [
+        "When you pick an app with your thumb in the app list, the selection no longer slips as you let go."])),
   dict(versions="0.10.4 – 0.10.5", big=False,
     de=("17. Dezember 2026", "Neues Icon und eine flüssigere App-Liste", [
         "Neues App-Icon: ein ruhiger Abendhimmel mit untergehender Sonne. Passt jetzt auch zu Designsymbolen.",
