@@ -360,6 +360,7 @@ footer { border-top: 1px solid var(--line); padding-block: 32px 48px; font-size:
 </style>
 
 <script defer src="https://userver.taile574c0.ts.net/script.js" data-website-id="868651f9-d772-4eb3-b1ca-0b34dcb4deab" data-domains="detox-launcher.com"></script>
+<link rel="stylesheet" href="../preview.css">
 </head>
 <body>
 <div class="wrap">
@@ -381,10 +382,11 @@ footer { border-top: 1px solid var(--line); padding-block: 32px 48px; font-size:
         </a>
         <span class="facts">Android 11+ · no ads · 12 languages</span>
       </div>
+      <a class="release-link" href="whats-new.html"><strong>New in 0.11.0</strong> · Style your clock and scroll one-handed →</a>
     </div>
 
     <div class="stage">
-      <span class="try">Try it</span>
+      <span class="try">Touch and hold the clock</span>
       <div class="phone">
         <div class="screen" id="screen" aria-label="Interactive preview of Detox Launcher">
           <span class="cam"></span>
@@ -398,8 +400,8 @@ footer { border-top: 1px solid var(--line); padding-block: 32px 48px; font-size:
 
           <div class="view home" id="home">
             <button class="tapbtn clock" id="clock" data-open="Clock" aria-label="Open clock app">09:41</button>
-            <div class="date"><button class="tapbtn" id="date" data-open="Calendar">Sat, 07.11.2026</button> · <button class="tapbtn" data-act="stats" aria-label="Show this week's screen time">1 h 12 min</button></div>
-            <div class="info"><span>6° cloudy</span> · <button class="tapbtn" data-open="Calendar">14:35 Dentist</button></div>
+            <div class="date"><button class="tapbtn" id="date" data-open="Calendar">Sat, 07.11.2026</button><span id="usage"> · <button class="tapbtn" data-act="stats" aria-label="Show this week's screen time">1 h 12 min</button></span></div>
+            <div class="info"><span>6° cloudy</span><span class="divider"> · </span><button class="tapbtn" data-open="Calendar">14:35 Dentist</button></div>
             <div class="apps" id="homeApps">
               <button class="app" data-person="Anna">Anna <span class="dots">•</span></button>
               <button class="app" data-person="Dad">Dad</button>
@@ -412,7 +414,7 @@ footer { border-top: 1px solid var(--line); padding-block: 32px 48px; font-size:
             </div>
           </div>
 
-          <div class="view drawer" id="drawer" aria-hidden="true">
+          <div class="view drawer" id="drawer" aria-hidden="true" inert>
             <div class="search">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M15.5 14h-.8l-.3-.3A6.5 6.5 0 1 0 9.5 16a6.5 6.5 0 0 0 4.2-1.6l.3.3v.8l5 5 1.5-1.5-5-5Zm-6 0a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9Z"/></svg>
               <input id="q" type="text" placeholder="Search" autocomplete="off" spellcheck="false" aria-label="Search apps">
@@ -424,17 +426,17 @@ footer { border-top: 1px solid var(--line); padding-block: 32px 48px; font-size:
           </div>
 
           <div class="sheet-scrim" id="scrim"></div>
-          <div class="sheet" id="sheet" role="dialog" aria-modal="false"></div>
+          <div class="sheet" id="sheet" inert role="dialog" aria-modal="false"></div>
           <div class="toast" id="toast"></div>
           <span class="finger" id="finger" aria-hidden="true"></span>
           <button class="homebar" id="homebar" aria-label="Go to home screen"></button>
         </div>
       </div>
       <div class="hints">
+        <button class="hint" data-act="customize" aria-controls="sheet">Style the clock</button>
         <button class="hint" data-act="drawer">↑ Swipe: all apps</button>
         <button class="hint" data-act="search">Search with a typo</button>
         <button class="hint" data-act="quick">← → Swipe: quick launch</button>
-        <button class="hint" data-act="menu">Long-press: menu</button>
         <button class="hint" data-act="stats">Tap screen time</button>
       </div>
     </div>
@@ -509,9 +511,10 @@ footer { border-top: 1px solid var(--line); padding-block: 32px 48px; font-size:
         <h3><b>One hand.</b> Every app.</h3>
         <p>The alphabet bar sits low on the edge, right where your thumb already rests. You reach every app without shifting your grip and without typing.</p>
         <ol class="steps">
-          <li><span><strong>Hold a letter</strong> until it locks in</span></li>
-          <li><span><strong>Swipe inward</strong> and that letter's apps appear</span></li>
-          <li><span><strong>Slide down</strong> and let go: the highlighted app opens</span></li>
+          <li><span><strong>Hold S</strong> on the bar and slide inward. A slight drift up or down won’t change the letter.</span></li>
+          <li><span><strong>Slide down.</strong> Hold your thumb at the bottom edge to scroll automatically as far as the last app under S.</span></li>
+          <li><span><strong>Move up slightly</strong> to pause. Move down again to keep scrolling.</span></li>
+          <li><span><strong>Lift your thumb</strong> to open the highlighted app.</span></li>
         </ol>
         <p class="small-note">Swipe back to the bar to cancel. The bar can also sit on the left.</p>
       </div>
@@ -555,12 +558,12 @@ footer { border-top: 1px solid var(--line); padding-block: 32px 48px; font-size:
       <h2>Calm, but yours.</h2>
     </div>
     <div class="more">
-      <div><h4>Gestures instead of icons</h4><p>Swipe left or right to launch your two quick-launch apps. Long-press opens the menu.</p></div>
-      <div><h4>Focus time</h4><p>Selected apps pause at set times every day. They vanish from the home screen and are grayed out in the list.</p></div>
-      <div><h4>Weather and next event</h4><p>One quiet line under the date. A home screen doesn't need more.</p></div>
-      <div><h4>Type and colors</h4><p>Weight, size and alignment of clock and apps. Colors can follow the time of day.</p></div>
-      <div><h4>Out of sight</h4><p>Rename or hide apps. Hidden apps wait at the end of the list.</p></div>
-      <div><h4>Set up in a minute</h4><p>A short assistant suggests your essential apps. Pick at least three and you're done.</p></div>
+      <div><h4>Clock and date</h4><p>Touch and hold the clock or date to preview fonts, sizes and weights for each one separately. They share a color with the info line.</p></div>
+      <div><h4>Your home screen</h4><p>Touch and hold an empty spot to change your favorites, text style or background. You can also reach all settings from here.</p></div>
+      <div><h4>Weather, events and screen time</h4><p>Touch and hold any of these to open its settings. Tap screen time for a look at your week.</p></div>
+      <div><h4>Gestures instead of icons</h4><p>Swipe left or right to open one of your two quick-launch apps.</p></div>
+      <div><h4>Focus time</h4><p>Choose which apps to pause and when to pause them each day.</p></div>
+      <div><h4>Out of sight</h4><p>Touch and hold an app to rename or hide it. Hidden apps are at the end of the list.</p></div>
     </div>
     <div class="strip" aria-label="Screenshots">
       <figure class="shot"><img src="../img/en/home.webp" alt="Home screen with clock, date, screen time and four apps" width="420" height="935" loading="lazy"><figcaption>Home screen</figcaption></figure>
@@ -620,6 +623,7 @@ footer { border-top: 1px solid var(--line); padding-block: 32px 48px; font-size:
   </div>
 </footer>
 
+<script src="../preview.js"></script>
 <script>
 (function () {
   const screen = document.getElementById('screen');
@@ -743,6 +747,8 @@ footer { border-top: 1px solid var(--line); padding-block: 32px 48px; font-size:
   function setDrawer(on) {
     screen.classList.toggle('is-drawer', on);
     drawer.setAttribute('aria-hidden', on ? 'false' : 'true');
+    drawer.inert = !on;
+    document.getElementById('home').inert = on;
     state = on ? 'drawer' : 'home';
   }
   function goHome() { closeSheet(); setDrawer(false); q.value = ''; renderList(); q.blur(); }
@@ -758,8 +764,17 @@ footer { border-top: 1px solid var(--line); padding-block: 32px 48px; font-size:
   const quickApps = { left: 'Spotify', right: 'Notes' };
   function quick(dir) { toast((dir === 'left' ? '← ' : '→ ') + 'Opening ' + quickApps[dir] + ' …'); }
 
-  function showSheet(html) { sheet.innerHTML = html; screen.classList.add('is-sheet'); }
-  function closeSheet() { screen.classList.remove('is-sheet'); }
+  function showSheet(html) {
+    sheet.innerHTML = html;
+    sheet.inert = false;
+    screen.classList.add('is-sheet');
+    sheet.setAttribute('aria-label', sheet.querySelector('h4')?.textContent || '');
+  }
+  function closeSheet() {
+    sheet.inert = true;
+    screen.classList.remove('is-sheet', 'editing');
+  }
+  const customize = setupHeaderPreview(screen, sheet, showSheet, closeSheet);
   document.getElementById('scrim').addEventListener('click', closeSheet);
 
   function appMenu(name) {
@@ -792,7 +807,7 @@ footer { border-top: 1px solid var(--line); padding-block: 32px 48px; font-size:
   /* Gesten: Wischen, Tippen, lange Drücken */
   let start = null, lpTimer = null, longFired = false;
   screen.addEventListener('pointerdown', e => {
-    if (e.target.closest('input, .alpha, .homebar')) return;
+    if (e.target.closest('input, .alpha, .homebar, .sheet, .sheet-scrim')) return;
     start = { x: e.clientX, y: e.clientY, t: Date.now(), target: e.target, scrollTop: list.scrollTop };
     longFired = false;
     const hit = e.target.closest('[data-app], [data-person]');
@@ -801,7 +816,10 @@ footer { border-top: 1px solid var(--line); padding-block: 32px 48px; font-size:
       longFired = true;
       if (hit && hit.dataset.person) personMenu(hit.dataset.person);
       else if (hit && hit.dataset.app) appMenu(hit.dataset.app);
-      else if (state === 'home') showSheet('<h4>Settings</h4><div class="opt">Home screen</div><div class="opt">Appearance</div><div class="opt">Screen time</div><div class="opt">Focus time</div><div class="opt">Your people</div>');
+      else if (state === 'home') {
+        if (e.target.closest('.info, [data-act="stats"]')) customize('info');
+        else customize(e.target.closest('#clock, #date')?.id);
+      }
     }, 480);
   });
   screen.addEventListener('pointermove', e => {
@@ -835,7 +853,7 @@ footer { border-top: 1px solid var(--line); padding-block: 32px 48px; font-size:
   }
   /* Tastatur: Enter/Leertaste auf Buttons im Telefon */
   screen.addEventListener('keydown', e => {
-    if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('button') && !e.target.closest('.alpha') && e.target.id !== 'homebar') {
+    if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('button') && !e.target.closest('.alpha, .sheet') && e.target.id !== 'homebar') {
       e.preventDefault(); tap(e.target);
     }
     if (e.key === 'Escape') { if (screen.classList.contains('is-sheet')) closeSheet(); else goHome(); }
@@ -901,176 +919,12 @@ footer { border-top: 1px solid var(--line); padding-block: 32px 48px; font-size:
       const word = 'camrea'; let i = 0;
       const typer = setInterval(() => { q.value = word.slice(0, ++i); renderList(); if (i >= word.length) clearInterval(typer); }, 110);
     }
-    if (a === 'menu') { goHome(); setTimeout(() => appMenu('Camera'), 60); }
+    if (a === 'customize') { goHome(); customize('clock'); }
     if (a === 'quick') { goHome(); setTimeout(() => quick('left'), 60); }
     if (a === 'stats') { goHome(); setTimeout(stats, 60); }
   }));
 
-  /* ---------- Einhandbedienung: Alphabet-Leiste halten, nach innen wischen, gleiten ---------- */
-  (function () {
-    const sc = document.getElementById('screen2');
-    if (!sc) return;
-    const list2 = document.getElementById('list2');
-    const alpha2 = document.getElementById('alpha2');
-    const bubble = document.getElementById('bubble2');
-    const bTxt = document.getElementById('bubbleTxt');
-    const bSub = document.getElementById('bubbleSub');
-    const arrow = document.getElementById('arrow2');
-    const thumb = document.getElementById('thumb2');
-    const toast2 = document.getElementById('toast2');
-
-    const sorted = [...apps].sort((a, b) => a.localeCompare(b, 'en'));
-    const byL = {};
-    sorted.forEach(a => { const L = norm(a)[0].toUpperCase(); (byL[L] = byL[L] || []).push(a); });
-    const letters2 = Object.keys(byL);
-    list2.innerHTML = sorted.map(a => `<div class="it" data-l="${norm(a)[0].toUpperCase()}">${esc(a)}</div>`).join('');
-    alpha2.innerHTML = letters2.map(L => `<span data-l="${L}">${L}</span>`).join('');
-
-    const u = () => sc.clientWidth / 300;
-    const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
-    let phase = 'idle', letter = null, holdT = null, holdRef = null, armRef = null, cur = { x: 0, y: 0 };
-    let anchorY = 0, idx = 0, step = 20;
-
-    function alphaBox() {
-      const r = alpha2.getBoundingClientRect(), s = sc.getBoundingClientRect();
-      return { top: r.top - s.top, h: r.height, cx: r.left - s.left + r.width / 2, bottom: r.bottom - s.top };
-    }
-    function letterAt(y) {
-      const b = alphaBox();
-      return letters2[clamp(Math.floor((y - b.top) / b.h * letters2.length), 0, letters2.length - 1)];
-    }
-    function yOf(L) { const b = alphaBox(); return b.top + (letters2.indexOf(L) + .5) * b.h / letters2.length; }
-    function clearHit() { list2.querySelectorAll('.hit').forEach(el => el.classList.remove('hit')); }
-    function scrollTo(L, i) {
-      const items = list2.querySelectorAll(`[data-l="${L}"]`);
-      const el = items[i] || items[0];
-      if (el) list2.scrollTop = el.offsetTop - list2.clientHeight * .25;
-      return el;
-    }
-    function showLetter(L) {
-      bubble.classList.add('on'); bubble.classList.remove('app');
-      bTxt.textContent = L; bSub.textContent = '';
-      alpha2.querySelectorAll('span').forEach(s => s.classList.toggle('cur', s.dataset.l === L));
-      clearHit(); scrollTo(L, 0);
-    }
-    function setThumb(p, on) { thumb.style.left = p.x + 'px'; thumb.style.top = p.y + 'px'; thumb.classList.toggle('on', on); }
-    function showArrow(p, txt) {
-      arrow.textContent = txt; arrow.style.left = p.x + 'px'; arrow.style.top = (p.y - 22 * u()) + 'px';
-      arrow.classList.add('on');
-    }
-    function setArmed(on) { alpha2.classList.toggle('armed', on); bubble.classList.toggle('armed', on); if (!on) arrow.classList.remove('on'); }
-    function startHold(p) {
-      clearTimeout(holdT); holdRef = p;
-      holdT = setTimeout(() => {
-        if (phase !== 'letter') return;
-        phase = 'armed'; armRef = { ...cur }; setArmed(true); showArrow(cur, '←');
-      }, 160);
-    }
-    function selectIdx(i) {
-      idx = i;
-      const a = byL[letter][i];
-      bubble.classList.add('app'); bTxt.textContent = a; bSub.textContent = 'Release to open';
-      clearHit(); const el = scrollTo(letter, i); if (el) el.classList.add('hit');
-    }
-    function down(p) {
-      cur = p; phase = 'letter'; letter = letterAt(p.y); showLetter(letter); setThumb(p, true); startHold(p);
-    }
-    function move(p) {
-      cur = p; setThumb(p, true);
-      if (phase === 'letter') {
-        const L = letterAt(p.y);
-        if (L !== letter) { letter = L; showLetter(L); }
-        if (Math.hypot(p.x - holdRef.x, p.y - holdRef.y) > 6 * u()) startHold(p);
-      } else if (phase === 'armed') {
-        const inward = armRef.x - p.x, dy = Math.abs(p.y - armRef.y);
-        if (inward >= 24 * u()) {
-          phase = 'selecting'; anchorY = p.y;
-          const space = alphaBox().bottom - p.y;
-          step = clamp(space / byL[letter].length, 14 * u(), 28 * u());
-          selectIdx(0); showArrow(p, '↕');
-        } else if (dy > 24 * u() && dy > inward) {
-          phase = 'letter'; setArmed(false); letter = letterAt(p.y); showLetter(letter); startHold(p);
-        } else {
-          if (inward < 6 * u()) { const L = letterAt(p.y); if (L !== letter) { letter = L; showLetter(L); armRef = { ...p }; } }
-          showArrow(p, '←');
-        }
-      } else if (phase === 'selecting') {
-        const inward = armRef.x - p.x;
-        if (inward < 12 * u()) { phase = 'armed'; showLetter(letter); showArrow(p, '←'); return; }
-        if (p.y < anchorY) anchorY = p.y;
-        const i = clamp(Math.floor((p.y - anchorY) / step), 0, byL[letter].length - 1);
-        if (i !== idx) selectIdx(i);
-        showArrow(p, '↕');
-      }
-    }
-    let t2;
-    function toastIt(msg) { toast2.textContent = msg; toast2.classList.add('on'); clearTimeout(t2); t2 = setTimeout(() => toast2.classList.remove('on'), 1500); }
-    function up() {
-      clearTimeout(holdT);
-      const chosen = phase === 'selecting' ? byL[letter][idx] : null;
-      phase = 'idle'; setArmed(false); bubble.classList.remove('on', 'app');
-      alpha2.querySelectorAll('.cur').forEach(s => s.classList.remove('cur'));
-      setThumb(cur, false);
-      if (chosen) { toastIt('Opening ' + chosen + ' …'); setTimeout(clearHit, 900); } else clearHit();
-    }
-
-    const local = e => { const r = sc.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; };
-    alpha2.addEventListener('pointerdown', e => {
-      e.preventDefault(); stopDemo2();
-      try { alpha2.setPointerCapture(e.pointerId); } catch (_) {}
-      down(local(e));
-    });
-    alpha2.addEventListener('pointermove', e => { if (phase !== 'idle' && !demoRunning) move(local(e)); });
-    alpha2.addEventListener('pointerup', () => { if (!demoRunning) up(); });
-    alpha2.addEventListener('pointercancel', () => { if (!demoRunning) up(); });
-    list2.addEventListener('click', e => { const it = e.target.closest('.it'); if (it) toastIt('Opening ' + it.textContent + ' …'); });
-    sc.addEventListener('pointerdown', () => stopDemo2(), true);
-
-    /* Vorführung: K bis S scrubben, halten, nach innen, eine App weiter, loslassen */
-    let demoRunning = false, runId = 0;
-    const ease = t => t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
-    function wait(ms) { return new Promise(res => setTimeout(res, ms)); }
-    function glide(to, ms, id) {
-      const from = { ...cur }, t0 = performance.now();
-      return new Promise(res => {
-        (function f(now) {
-          if (id !== runId) return res();
-          const k = Math.min(1, (now - t0) / ms), e = ease(k);
-          move({ x: from.x + (to.x - from.x) * e, y: from.y + (to.y - from.y) * e });
-          k < 1 ? requestAnimationFrame(f) : res();
-        })(t0);
-      });
-    }
-    async function demo2() {
-      if (reduced) return;
-      stopDemo2();
-      const id = ++runId; demoRunning = true;
-      const live = () => id === runId;
-      const b = alphaBox();
-      cur = { x: b.cx, y: yOf('K') }; setThumb(cur, true);
-      await wait(350); if (!live()) return;
-      down({ ...cur });
-      await glide({ x: b.cx, y: yOf('S') }, 900, id); if (!live()) return;
-      await wait(550); if (!live()) return;
-      await glide({ x: b.cx - 44 * u(), y: cur.y - 2 }, 380, id); if (!live()) return;
-      await wait(450); if (!live()) return;
-      await glide({ x: cur.x - 4 * u(), y: anchorY + step * 1.4 }, 520, id); if (!live()) return;
-      await wait(650); if (!live()) return;
-      demoRunning = false; up();
-    }
-    function stopDemo2() {
-      if (!demoRunning) return;
-      runId++; demoRunning = false; phase = 'idle'; up();
-    }
-
-    document.getElementById('replay2').addEventListener('click', demo2);
-    if ('IntersectionObserver' in window) {
-      const io3 = new IntersectionObserver(es => {
-        if (es.some(e => e.isIntersecting)) { io3.disconnect(); setTimeout(demo2, 500); }
-      }, { threshold: .7 });
-      io3.observe(sc);
-    }
-  })();
+  setupOneHandPreview(apps, norm, esc, reduced);
 })();
 </script>
 </body>
