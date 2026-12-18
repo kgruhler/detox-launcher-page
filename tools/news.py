@@ -5,7 +5,7 @@ OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path
 PLAY = "https://play.google.com/store/apps/details?id=com.kevinnovation.detoxlauncher"
 
 ENTRIES = [
-  dict(versions="0.10.6 – 0.11.0", big=True,
+  dict(versions="0.10.6 – 0.11.1", big=True,
     de=("18. Dezember 2026", "Die Startseite direkt anpassen", [
         "Halte die Uhr oder das Datum gedrückt. In der Vorschau siehst du sofort, wie Schriftart, Größe und Stärke wirken. Die Farben gelten für beide.",
         "Halte eine freie Stelle gedrückt, um Favoriten, Schrift und Hintergrund zu ändern. Von hier kommst du auch zu allen Einstellungen.",
