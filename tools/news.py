@@ -5,6 +5,19 @@ OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path
 PLAY = "https://play.google.com/store/apps/details?id=com.kevinnovation.detoxlauncher"
 
 ENTRIES = [
+  dict(versions="0.11.2", big=True,
+    de=("19. Dezember 2026", "Besser erreichbar und direkt sichtbar", [
+        "Die kompakte Buchstabenleiste vergrößert beim Ziehen den gewählten Buchstaben und seine Nachbarn. Unter Apps & Suche passt du den Daumenbereich an deine Hand an.",
+        "Beim Verstellen von Uhr, Schrift und Farben siehst du deine echte Startseite. Nur der verwendete Regler bleibt darüber sichtbar. Für den Daumenbereich erscheint die App-Liste.",
+        "Die Vorschau bleibt auch beim Hin-und-zurück-Ziehen stabil. Nach dem Loslassen kehrst du an dieselbe Stelle in den Einstellungen zurück.",
+        "Die App-Auswahl beginnt auch dann zuverlässig, wenn du schon während des Haltens nach innen wischst und dort stehen bleibst.",
+        "Die große Buchstaben-Bubble erscheint wieder dort, wo du sie eingestellt hast. Hinweise am unteren Listenrand zeigen Scrollen und Pause an."]),
+    en=("December 19, 2026", "Easier to reach, easier to preview", [
+        "The compact alphabet bar magnifies the selected letter and its neighbors as you drag. Adjust thumb reach under Apps & Search to fit your hand.",
+        "See clock, text and color changes on your actual home screen while adjusting them. Only the active control stays visible. Thumb reach uses the app list as its preview.",
+        "Previews stay active during back-and-forth slider movements. Release to return to the same position in settings.",
+        "App selection also starts reliably if you move inward during the hold and then keep your thumb still.",
+        "The large letter bubble respects your chosen position again. Bottom-edge hints show scrolling and pause."])),
   dict(versions="0.10.6 – 0.11.1", big=True,
     de=("18. Dezember 2026", "Die Startseite direkt anpassen", [
         "Halte die Uhr oder das Datum gedrückt. In der Vorschau siehst du sofort, wie Schriftart, Größe und Stärke wirken. Die Farben gelten für beide.",
