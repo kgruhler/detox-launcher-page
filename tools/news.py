@@ -6,41 +6,35 @@ PLAY = "https://play.google.com/store/apps/details?id=com.kevinnovation.detoxlau
 
 ENTRIES = [
   dict(versions="0.11.2 – 0.11.3", big=True,
-    de=("19. Dezember 2026", "Besser erreichbar und direkt sichtbar", [
-        "Die Suche öffnet eine eindeutige App erst nach einer kurzen Tipp-Pause. Tippst du weiter, etwa „DKB was kann ich …“, startet Enter die Websuche mit deinem ganzen Satz.",
-        "Bei großer Schrift oder Uhr erreichst du alle neun Favoriten über den Knopf „weitere Favoriten“.",
-        "Die kompakte Buchstabenleiste vergrößert beim Ziehen den gewählten Buchstaben und seine Nachbarn. Unter Apps & Suche passt du den Daumenbereich an deine Hand an.",
-        "Beim Verstellen von Uhr, Schrift und Farben siehst du deine echte Startseite. Nur der verwendete Regler bleibt darüber sichtbar. Für den Daumenbereich erscheint die App-Liste.",
-        "Die Vorschau bleibt auch beim Hin-und-zurück-Ziehen stabil. Nach dem Loslassen kehrst du an dieselbe Stelle in den Einstellungen zurück.",
-        "Die App-Auswahl beginnt auch dann zuverlässig, wenn du schon während des Haltens nach innen wischst und dort stehen bleibst.",
-        "Die große Buchstaben-Bubble erscheint wieder dort, wo du sie eingestellt hast. Hinweise am unteren Listenrand zeigen Scrollen und Pause an."]),
-    en=("December 19, 2026", "Easier to reach, easier to preview", [
-        "Search opens a single matching app only after a short typing pause. Keep typing, e.g. \"bank how do I …\", and Enter searches the web for your whole sentence.",
-        "With large text or clock, all nine favorites stay reachable via the \"more favorites\" button.",
-        "The compact alphabet bar magnifies the selected letter and its neighbors as you drag. Adjust thumb reach under Apps & Search to fit your hand.",
-        "See clock, text and color changes on your actual home screen while adjusting them. Only the active control stays visible. Thumb reach uses the app list as its preview.",
-        "Previews stay active during back-and-forth slider movements. Release to return to the same position in settings.",
-        "App selection also starts reliably if you move inward during the hold and then keep your thumb still.",
-        "The large letter bubble respects your chosen position again. Bottom-edge hints show scrolling and pause."])),
+    de=("19. Dezember 2026", "Klüger suchen, bequemer einstellen", [
+        "Die Suche unterscheidet jetzt zwischen App und Frage. Tippst du „Kamera“ und hältst kurz inne, öffnet sich die Kamera. Schreibst du weiter, etwa „Kamera Nachtmodus einstellen“, und tippst auf Enter, suchst du im Web danach.",
+        "Alle neun Favoriten bleiben erreichbar, auch bei großer Schrift oder großer Uhr. Was auf der Startseite keinen Platz mehr hat, öffnest du über „+ weitere Favoriten“.",
+        "Uhr, Schrift und Farben stellst du mit Blick auf deine echte Startseite ein. Während du einen Regler bewegst, tritt alles andere zurück, damit du die Wirkung sofort siehst.",
+        "Die Buchstabenleiste vergrößert beim Ziehen den Buchstaben unter deinem Daumen. Unter Apps & Suche legst du fest, wie hoch die Leiste reicht, damit dein Daumen jeden Buchstaben bequem erreicht.",
+        "Die App-Auswahl mit dem Daumen reagiert zuverlässiger, und die große Buchstabenanzeige erscheint wieder dort, wo du sie haben möchtest."]),
+    en=("December 19, 2026", "Smarter search, easier customizing", [
+        "Search now tells apps and questions apart. Type “Camera” and pause briefly to open the camera. Keep typing, like “Camera night mode settings”, and press Enter to search the web instead.",
+        "All nine favorites stay within reach, even with large text or a large clock. Anything that doesn't fit on the home screen opens from “+ more favorites”.",
+        "Adjust clock, text and colors while looking at your actual home screen. As you move a slider, everything else steps aside so you see the effect right away.",
+        "The alphabet bar magnifies the letter under your thumb as you drag. Under Apps & Search, set how high the bar reaches so your thumb gets to every letter comfortably.",
+        "Picking an app with your thumb is more reliable, and the large letter indicator appears where you placed it again."])),
   dict(versions="0.10.6 – 0.11.1", big=True,
     de=("18. Dezember 2026", "Die Startseite direkt anpassen", [
-        "Halte die Uhr oder das Datum gedrückt. In der Vorschau siehst du sofort, wie Schriftart, Größe und Stärke wirken. Die Farben gelten für beide.",
-        "Halte eine freie Stelle gedrückt, um Favoriten, Schrift und Hintergrund zu ändern. Von hier kommst du auch zu allen Einstellungen.",
-        "Auch Wetter, Termin und Bildschirmzeit haben ihre Einstellungen direkt dort, wo du sie siehst. Halte die jeweilige Anzeige gedrückt.",
-        "Die Buchstabenleiste lässt sich ruhiger bedienen. Die Buchstaben haben mehr Platz, kleine Bewegungen wechseln seltener die Auswahl und am Listenende bleibt dein Buchstabe markiert.",
-        "In der App-Liste bleibt der gewählte Buchstabe beim Einwischen stabil. Am unteren Rand scrollt die Liste bis zur letzten App dieses Buchstabens. Ziehe den Daumen leicht hoch für eine Pause und wieder nach unten zum Weiterscrollen.",
-        "Beim Loslassen verrutscht die App-Auswahl nicht mehr."]),
+        "Halte die Uhr oder das Datum gedrückt, um Schriftart, Größe und Stärke zu ändern. Die Vorschau zeigt dir sofort, wie es aussieht.",
+        "Halte eine freie Stelle gedrückt, um Favoriten, Schrift und Hintergrund zu ändern. Von dort erreichst du auch alle Einstellungen.",
+        "Wetter, nächster Termin und Bildschirmzeit stellst du genau dort ein, wo du sie siehst: einfach die Anzeige gedrückt halten.",
+        "Die Buchstabenleiste ist ruhiger zu bedienen. Die Buchstaben haben mehr Platz, und kleine Daumenbewegungen springen seltener zum Nachbarbuchstaben.",
+        "Beim Wählen einer App scrollt die Liste weiter, solange dein Daumen am unteren Rand bleibt. Ein kurzes Hochziehen pausiert. Beim Loslassen öffnet sich zuverlässig die markierte App."]),
     en=("December 18, 2026", "Customize your home screen in place", [
-        "Touch and hold the clock or date to preview different fonts, sizes and weights. The colors apply to both.",
-        "Hold an empty spot to change your favorites, text style or background. You can also reach all settings from here.",
-        "Touch and hold the weather, your next event or your screen time to open its settings.",
-        "The alphabet bar gives letters more room. Small thumb movements are less likely to change the selection, and your letter stays highlighted at the end of the list.",
-        "In the app drawer, the selected letter stays put as you slide inwards. Hold your thumb at the bottom edge to scroll to the last app under that letter. Move up slightly to pause and down again to resume.",
-        "The selected app no longer slips as you lift your thumb."])),
+        "Touch and hold the clock or date to change font, size and weight. The preview shows the result right away.",
+        "Touch and hold an empty spot to change your favorites, text style or background. All settings are one tap away from there.",
+        "Weather, your next event and screen time are set up right where you see them: just touch and hold.",
+        "The alphabet bar is calmer to use. Letters have more room, and small thumb movements are less likely to jump to the next letter.",
+        "While picking an app, the list keeps scrolling as long as your thumb rests at the bottom edge. Move up slightly to pause. Lift your thumb to open the highlighted app."])),
   dict(versions="0.10.4 – 0.10.5", big=False,
     de=("17. Dezember 2026", "Neues Icon und eine flüssigere App-Liste", [
         "Neues App-Icon: ein ruhiger Abendhimmel mit untergehender Sonne. Passt jetzt auch zu Designsymbolen.",
-        "In der App-Liste bleibt der aktuelle Buchstabe oben stehen, und die Alphabet-Leiste zeigt, wo du gerade bist.",
+        "In der App-Liste bleibt der aktuelle Buchstabe oben stehen, und die Buchstabenleiste zeigt, wo du gerade bist.",
         "Wählst du eine App über die Leiste, folgt die Liste deinem Daumen."]),
     en=("December 17, 2026", "New icon and a smoother app list", [
         "New app icon: a calm evening sky with a setting sun. Now also works with themed icons.",
@@ -84,8 +78,8 @@ ENTRIES = [
         "Search understands typos and initials and can start a web search with the search engine of your choice.",
         "A short setup on first launch helps you pick your favorites."])),
   dict(versions="0.9.7", big=False,
-    de=("25. Oktober 2026", "Eine flüssigere Alphabet-Leiste", [
-        "Die Alphabet-Leiste reagiert flüssiger: Beim langsamen Scrollen werden keine Buchstaben mehr übersprungen.",
+    de=("25. Oktober 2026", "Eine flüssigere Buchstabenleiste", [
+        "Die Buchstabenleiste reagiert flüssiger: Beim langsamen Scrollen werden keine Buchstaben mehr übersprungen.",
         "Neu in den Einstellungen: App-Icons neben den Namen in der App-Liste."]),
     en=("October 25, 2026", "A smoother alphabet bar", [
         "The alphabet bar feels smoother: slow scrolling no longer skips letters.",
