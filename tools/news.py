@@ -5,19 +5,25 @@ OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path
 PLAY = "https://play.google.com/store/apps/details?id=com.kevinnovation.detoxlauncher"
 
 ENTRIES = [
-  dict(versions="0.11.2 – 0.11.3", big=True,
+  dict(versions="0.11.2 – 0.11.4", big=True,
     de=("19. Dezember 2026", "Klüger suchen, bequemer einstellen", [
         "Die Suche unterscheidet jetzt zwischen App und Frage. Tippst du „Kamera“ und hältst kurz inne, öffnet sich die Kamera. Schreibst du weiter, etwa „Kamera Nachtmodus einstellen“, und tippst auf Enter, suchst du im Web danach.",
         "Alle neun Favoriten bleiben erreichbar, auch bei großer Schrift oder großer Uhr. Was auf der Startseite keinen Platz mehr hat, öffnest du über „+ weitere Favoriten“.",
         "Uhr, Schrift und Farben stellst du mit Blick auf deine echte Startseite ein. Während du einen Regler bewegst, tritt alles andere zurück, damit du die Wirkung sofort siehst.",
         "Die Buchstabenleiste vergrößert beim Ziehen den Buchstaben unter deinem Daumen. Unter Apps & Suche legst du fest, wie hoch die Leiste reicht, damit dein Daumen jeden Buchstaben bequem erreicht.",
-        "Die App-Auswahl mit dem Daumen reagiert zuverlässiger, und die große Buchstabenanzeige erscheint wieder dort, wo du sie haben möchtest."]),
+        "Die App-Auswahl mit dem Daumen reagiert zuverlässiger, und die große Buchstabenanzeige erscheint wieder dort, wo du sie haben möchtest.",
+        "Der Launcher startet spürbar schneller, und Farb- und Größenregler flackern nicht mehr.",
+        "Helles Hintergrundbild und weiße Schrift? Dann werden Schrift, Uhr und Statusleiste automatisch dunkel, damit du alles lesen kannst. Deine gewählte Farbe bleibt gespeichert.",
+        "Die Einführung ist kürzer und fragt jetzt auch nach deinen Menschen."]),
     en=("December 19, 2026", "Smarter search, easier customizing", [
         "Search now tells apps and questions apart. Type “Camera” and pause briefly to open the camera. Keep typing, like “Camera night mode settings”, and press Enter to search the web instead.",
         "All nine favorites stay within reach, even with large text or a large clock. Anything that doesn't fit on the home screen opens from “+ more favorites”.",
         "Adjust clock, text and colors while looking at your actual home screen. As you move a slider, everything else steps aside so you see the effect right away.",
         "The alphabet bar magnifies the letter under your thumb as you drag. Under Apps & Search, set how high the bar reaches so your thumb gets to every letter comfortably.",
-        "Picking an app with your thumb is more reliable, and the large letter indicator appears where you placed it again."])),
+        "Picking an app with your thumb is more reliable, and the large letter indicator appears where you placed it again.",
+        "The launcher starts noticeably faster, and color and size sliders no longer flicker.",
+        "Bright wallpaper with white text? Text, clock and status bar now turn dark automatically so you can read everything. Your chosen color stays saved.",
+        "The introduction is shorter and now also asks about your people."])),
   dict(versions="0.10.6 – 0.11.1", big=True,
     de=("18. Dezember 2026", "Die Startseite direkt anpassen", [
         "Halte die Uhr oder das Datum gedrückt, um Schriftart, Größe und Stärke zu ändern. Die Vorschau zeigt dir sofort, wie es aussieht.",
