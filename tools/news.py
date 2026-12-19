@@ -5,14 +5,18 @@ OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path
 PLAY = "https://play.google.com/store/apps/details?id=com.kevinnovation.detoxlauncher"
 
 ENTRIES = [
-  dict(versions="0.11.2", big=True,
+  dict(versions="0.11.2 – 0.11.3", big=True,
     de=("19. Dezember 2026", "Besser erreichbar und direkt sichtbar", [
+        "Die Suche öffnet eine eindeutige App erst nach einer kurzen Tipp-Pause. Tippst du weiter, etwa „DKB was kann ich …“, startet Enter die Websuche mit deinem ganzen Satz.",
+        "Bei großer Schrift oder Uhr erreichst du alle neun Favoriten über den Knopf „weitere Favoriten“.",
         "Die kompakte Buchstabenleiste vergrößert beim Ziehen den gewählten Buchstaben und seine Nachbarn. Unter Apps & Suche passt du den Daumenbereich an deine Hand an.",
         "Beim Verstellen von Uhr, Schrift und Farben siehst du deine echte Startseite. Nur der verwendete Regler bleibt darüber sichtbar. Für den Daumenbereich erscheint die App-Liste.",
         "Die Vorschau bleibt auch beim Hin-und-zurück-Ziehen stabil. Nach dem Loslassen kehrst du an dieselbe Stelle in den Einstellungen zurück.",
         "Die App-Auswahl beginnt auch dann zuverlässig, wenn du schon während des Haltens nach innen wischst und dort stehen bleibst.",
         "Die große Buchstaben-Bubble erscheint wieder dort, wo du sie eingestellt hast. Hinweise am unteren Listenrand zeigen Scrollen und Pause an."]),
     en=("December 19, 2026", "Easier to reach, easier to preview", [
+        "Search opens a single matching app only after a short typing pause. Keep typing, e.g. \"bank how do I …\", and Enter searches the web for your whole sentence.",
+        "With large text or clock, all nine favorites stay reachable via the \"more favorites\" button.",
         "The compact alphabet bar magnifies the selected letter and its neighbors as you drag. Adjust thumb reach under Apps & Search to fit your hand.",
         "See clock, text and color changes on your actual home screen while adjusting them. Only the active control stays visible. Thumb reach uses the app list as its preview.",
         "Previews stay active during back-and-forth slider movements. Release to return to the same position in settings.",
